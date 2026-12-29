@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Iyalan Malam Muhammed Bello Maikaral",
+  "short_name": "Iyalan Maikaral",
+  "description": "Tarihin asali da zuriyar iyalan Malam Muhammed Bello Maikaral.",
+  "lang": "ha",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f2",
+  "theme_color": "#174b35",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
